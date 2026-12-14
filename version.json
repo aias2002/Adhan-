@@ -1,9 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/aias2002/Adhan-/releases/download/v1.6/Adhan%2B.apk",
+  "versionCode": 9,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/aias2002/Adhan-/releases/download/v1.8/Adhan%2B.apk",
+  "mirrorUrl": "https://github.com/aias2002/Adhan-/releases/latest",
   "changelog": {
-    "ar": "تحديث جديد يتضمن تحسين أصوات الأذان وتخصيص الفجر واستقرار التحديثات",
-    "en": "New update with Adhan improvements and direct download"
-  }
+    "ar": "• عرض العدّاد التنازلي للشروق بين الفجر والشروق، ثم لصلاة الظهر بعد الشروق.\n• توسيط اسم المدينة في الشاشة الرئيسية وتحسين تباين الألوان والوضع الداكن.\n• إصلاح عرض اسم الصلاة في شريط الأذان والصامت التلقائي، وحفظ تعديل التاريخ الهجري.\n• تحسين استقرار خدمة الأذان، تتبع الموقع التلقائي، ودقة لغة وأرقام شاشة الأذان الكاملة.",
+    "en": "• Show countdown to Sunrise between Fajr and Sunrise, then to Dhuhr after Sunrise.\n• Center city name on the main screen and improve dark mode and text contrast.\n• Fix active prayer name in the adhan banner/auto-silent and persist Hijri date offset.\n• Improve adhan service stability, background location updates, and full-screen alarm localization."
+  },
+  "minVersionCode": 1
 }
